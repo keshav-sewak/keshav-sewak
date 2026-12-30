@@ -1,6 +1,6 @@
-### Hi, I'm Keshav Sewak
+### Hi, I'm Keshav S
 
-2nd-Year B.Tech CSE (AI/ML) @ KIIT • Building first-principles PyTorch systems, GPU memory tooling, and reproducible AI evaluations.
+Building first-principles PyTorch systems, GPU memory tooling, and reproducible AI evaluations.
 
 #### Featured Engineering Work
 - **[vram-calc](https://github.com/keshav-sewak/vram-calc)** — Exact LLM training & inference VRAM calculator (weights, GQA KV-cache, activations, QLoRA optimizer states) with zero-dependency CLI, Web UI, and PyTorch `torch.cuda.max_memory_allocated()` verification tests.
