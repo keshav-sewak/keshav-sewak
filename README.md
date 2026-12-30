@@ -1,4 +1,4 @@
-### Hi, I'm Keshav S
+### Hi there
 
 Building first-principles PyTorch systems, GPU memory tooling, and reproducible AI evaluations.
 
